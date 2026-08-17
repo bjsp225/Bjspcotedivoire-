@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BJSP Côte d'Ivoire</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #07111f, #142b46);
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #e21b23;
+}
+
+.logo {
+    width: 130px;
+    max-width: 45%;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.slogan {
+    color: #ffd21c;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav {
+    background: #e21b23;
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+section {
+    padding: 45px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #ffd21c;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.hero {
+    text-align: center;
+    background: linear-gradient(180deg, #10243a, #07111f);
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background: #e21b23;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #10243a;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 4px solid #e21b23;
+}
+
+.card h3 {
+    color: #ffd21c;
+    margin-bottom: 10px;
+}
+
+.warning {
+    background: #261b05;
+    border: 2px solid #ffd21c;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #030912;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 3px solid #e21b23;
+}
+
+footer strong {
+    color: #ffd21c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div style="font-size:70px;">🚒</div>
+
+    <h1>BRIGADE DES JEUNES<br>SAPEURS-POMPIERS</h1>
+
+    <p class="slogan">CÔTE D'IVOIRE 🇨🇮</p>
+
+    <p>Former • Prévenir • Secourir • Servir</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#mission">Mission</a>
+    <a href="#prevention">Prévention</a>
+    <a href="#formation">Formation</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="accueil" class="hero">
+
+    <h2>Bienvenue à la BJSP 🇨🇮</h2>
+
+    <p>
+        La Brigade des Jeunes Sapeurs-Pompiers est une initiative
+        citoyenne destinée à sensibiliser et former les jeunes au
+        secourisme, à la prévention des risques, à la discipline,
+        à la solidarité et au sens des responsabilités.
+    </p>
+
+    <a class="button" href="#mission">
+        Découvrir notre projet
+    </a>
+
+</section>
+
+<section id="mission">
+
+    <h2>🚒 Notre mission</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🩺 Secourisme</h3>
+            <p>
+                Sensibiliser les jeunes aux gestes de premiers secours
+                et aux bons comportements face à une situation d'urgence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Prévention</h3>
+            <p>
+                Apprendre à identifier les risques et à adopter des
+                comportements permettant de protéger les personnes
+                et les biens.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤝 Solidarité</h3>
+            <p>
+                Développer l'esprit d'équipe, l'entraide et le sens
+                du service envers la communauté.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎖️ Discipline</h3>
+            <p>
+                Encourager la responsabilité, la ponctualité,
+                le respect et l'engagement citoyen.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="prevention">
+
+    <h2>🛡️ Prévention des risques</h2>
+
+    <p>
+        La prévention est au cœur de notre action. Chaque jeune doit
+        apprendre à reconnaître les dangers et à éviter les comportements
+        qui peuvent mettre sa vie ou celle des autres en danger.
+    </p>
+
+    <br>
+
+    <div class="warning">
+
+        <h3>⚠️ Les bons réflexes</h3>
+
+        <p>
+            • Rester vigilant dans les lieux publics.<br>
+            • Respecter les consignes de sécurité.<br>
+            • Ne pas s'exposer inutilement à un danger.<br>
+            • Alerter rapidement les services compétents en cas d'urgence.<br>
+            • Sensibiliser son entourage aux risques.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="formation">
+
+    <h2>🎓 Formation</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🩺 Premiers secours</h3>
+            <p>
+                Initiation aux comportements et gestes de secours
+                dans un cadre pédagogique et encadré.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔥 Risques incendie</h3>
+            <p>
+                Sensibilisation aux causes des incendies et aux moyens
+                de prévention.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🇨🇮 Citoyenneté</h3>
+            <p>
+                Développer le respect, la responsabilité et
+                l'engagement envers la communauté.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>🎯 Notre vision</h2>
+
+    <p>
+        Notre objectif est de contribuer à bâtir une jeunesse ivoirienne
+        responsable, disciplinée, solidaire et consciente des risques
+        qui l'entourent.
+    </p>
+
+    <br>
+
+    <p>
+        Nous souhaitons développer la BJSP progressivement, dans le respect
+        des institutions, des autorités et des services officiels compétents.
+    </p>
+
+</section>
+
+<section id="contact">
+
+    <h2>📞 Contact</h2>
+
+    <p>
+        Vous souhaitez découvrir le projet BJSP, nous accompagner ou
+        obtenir davantage d'informations ?
+    </p>
+
+    <br>
+
+    <a class="button" href="https://wa.me/2250000000000">
+        Nous contacter sur WhatsApp
+    </a>
+
+</section>
+
+<footer>
+
+    <p><strong>BRIGADE DES JEUNES SAPEURS-POMPIERS</strong></p>
+
+    <p>Côte d'Ivoire 🇨🇮</p>
+
+    <p>Former • Prévenir • Secourir • Servir</p>
+
+    <br>
+
+    <p>
+        ⚠️ La BJSP est un projet citoyen en développement et
+        ne constitue pas un service officiel d'intervention ou de secours.
+    </p>
+
+    <br>
+
+    <p>© 2026 BJSP Côte d'Ivoire</p>
+
+</footer>
+
+</body>
+  </html>
